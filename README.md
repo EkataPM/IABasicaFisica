@@ -27,3 +27,14 @@ public class OlaMundo : MonoBehaviour
 }
 
 ```
+
+#Pruebas con Físicas
+## proyectiles
+
+**Jugador** *shellSimple*
+**NPC** *shellphysicsSimulated*
+**Torre** *simpleRigidbody*
+
+# torre
+
+He desctivado el movimiento hacia delante y la rotación del cañón ya que ahora no es un objeto independiente.
